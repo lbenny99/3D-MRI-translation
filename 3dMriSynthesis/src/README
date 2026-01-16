@@ -1,0 +1,11 @@
+To run training, run main.py with one argument: base project dir. You can also optionally change the seed, it uses 42 as default.
+
+- The base project directory must contain the following folders: data, src and results. The shared directory follows this format.
+
+- main.py will run everything. It will provide you options when you run it, select appropriately. Read comments in main.py for more info. 
+
+- Please contact me if you have any issues... The software is pretty messy with lots of unimplemented stuff that causes strange bugs...
+
+- The options.json file contains all settings for training, you can change these settings manually by editing the "current" options in the json file, or you can select "change training options" when running main. DO NOT MANUALLY CHANGE DEFAULT OPTIONS.
+
+- To perform transfer learning: Run phase 1 with a certain 
